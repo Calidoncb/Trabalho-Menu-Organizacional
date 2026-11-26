@@ -24,9 +24,7 @@ int main(){
         scanf("%d", &onde);
      times[onde] = registro();
      printf("%s %d %d %f", times[cont].nome, times[cont].vitorias, times[cont].derrotas, times[cont].pontos);
-     //arquivo = fopen("registro_competidores.txt", "a");
-     //fprintf(arquivo, "%s %d %d %.2f\n", times[cont].nome, times[cont].vitorias, times[cont].derrotas, times[cont].pontos);
-     //fclose(arquivo);
+     
      cont = cont+1;
      }
      else{
