@@ -23,7 +23,7 @@ int main(){
         printf("Em que posição que desejas registrar? (posições de máquina)\n");
         scanf("%d", &onde);
      times[onde] = registro();
-     printf("%s %d %d %f", times[cont].nome, times[cont].vitorias, times[cont].derrotas, times[cont].pontos);
+     printf("%s %d %d %f", times[onde].nome, times[onde].vitorias, times[onde].derrotas, times[onde].pontos);
      
      cont = cont+1;
      }
