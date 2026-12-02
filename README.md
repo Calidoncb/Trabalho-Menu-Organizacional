@@ -13,8 +13,6 @@ Tem a capacidade de registrar dados, modificá-los e salvá-los para outros usos
 O ambiente usado foi o Visual Studio Code. Usando a extensão para utilização e aproveitamento de linguagens C/C++
 provida pela Microsoft. A completude da pasta foi aberta sozinha (sem mais nenhum outro arquivo de código). Todos os 
 códigos deverão ser compilados em conjunto. 
-**Caso necessário, deixo em extra (em uma pasta separada e desconsiderada no agrupamento dos códigos em junto ao visual
-studio code) meus arquivos "launch.json" e "tasks.json"**
 
 # Módulos do projeto:
 Trabalho-menu-organizacional.c | Menu principal e fluxo do programa (main.c só que com outro nome).
